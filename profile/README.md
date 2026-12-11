@@ -8,7 +8,8 @@
 
 DooRMaN.ai greets everyone at your website's door, visitors and their personal AI agents alike, and helps get their request solved.
 
-- **Voice and text chat.** Visitors can talk to it by real-time voice (xAI, with Deepgram voice support) or in writing (any OpenAI-compatible chat provider).
+- **Voice and text chat.** Visitors can talk to it by real-time voice (xAI and Deepgram Voice Agents) or in writing (any OpenAI-compatible chat provider).
+- **Lead capture and human handoff.** When the assistant can't answer from the site or a visitor asks for a person, it captures their request and delivers it by email or webhook.
 - **Personal agents, by protocol.** Personal AI agents can reach the same doorman over the Personal Agent Protocol (PACT) through `/.well-known/poppy.json`.
 - **Works on any website and storefront.** Add it to WordPress/WooCommerce, Wix, or any site with a single script tag. One deployment can answer for several sites.
 
@@ -17,14 +18,15 @@ DooRMaN.ai greets everyone at your website's door, visitors and their personal A
 | Repository | License | Description |
 | --- | --- | --- |
 | [drmn-ai/doorman-server](https://github.com/drmn-ai/doorman-server) | Apache-2.0 | The DooRMaN.ai server: an AI doorman for websites that answers people (chat and voice) and their personal agents. Deploys on Vercel. |
+| [drmn-ai/wp-doorman-ai](https://github.com/drmn-ai/wp-doorman-ai) | GPL-2.0-or-later | WordPress and WooCommerce plugin for DooRMaN.ai: website chat, real-time voice (xAI and Deepgram), visitor requests / lead capture, WooCommerce catalog and order lookup, and Personal Agent Protocol support. |
 | [drmn-ai/poppy-client](https://github.com/drmn-ai/poppy-client) | Apache-2.0 | Hosted test-agent identity for the Poppy / Personal Agent Protocol validator. Deploy on Vercel in a minute. |
-
-**WordPress / WooCommerce plugin:** see the [WordPress install guide](https://drmn.ai/docs/wordpress).
 
 ## Learn more
 
 - Website: [https://drmn.ai](https://drmn.ai)
 - Docs: [https://drmn.ai/docs](https://drmn.ai/docs)
+- WordPress install guide: [https://drmn.ai/docs/wordpress](https://drmn.ai/docs/wordpress)
+- Latest WordPress plugin release: [v0.3.8](https://github.com/drmn-ai/wp-doorman-ai/releases/tag/v0.3.8)
 
 ## Created by
 
