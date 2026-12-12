@@ -26,7 +26,7 @@ DooRMaN.ai greets everyone at your website's door, visitors and their personal A
 - Website: [https://drmn.ai](https://drmn.ai)
 - Docs: [https://drmn.ai/docs](https://drmn.ai/docs)
 - WordPress install guide: [https://drmn.ai/docs/wordpress](https://drmn.ai/docs/wordpress)
-- Latest WordPress plugin release: [latest release](https://github.com/drmn-ai/wp-doorman-ai/releases/latest)  [![Latest release](https://img.shields.io/github/v/release/drmn-ai/wp-doorman-ai)](https://github.com/drmn-ai/wp-doorman-ai/releases/latest)
+- Latest WordPress plugin release: [![Latest release](https://img.shields.io/github/v/release/drmn-ai/wp-doorman-ai)](https://github.com/drmn-ai/wp-doorman-ai/releases/latest)
 
 ## Created by
 
