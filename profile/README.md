@@ -11,7 +11,8 @@ DooRMaN.ai greets everyone at your website's door, visitors and their personal A
 - **Voice and text chat.** Visitors can talk to it by real-time voice (xAI and Deepgram Voice Agents) or in writing (any OpenAI-compatible chat provider).
 - **Lead capture and human handoff.** When the assistant can't answer from the site or a visitor asks for a person, it captures their request and delivers it by email or webhook.
 - **Personal agents, by protocol.** Personal AI agents can reach the same doorman over the Personal Agent Protocol (PACT) through `/.well-known/poppy.json`.
-- **Works on any website and storefront.** Add it to WordPress/WooCommerce, Wix, or any site with a single script tag. One deployment can answer for several sites.
+- **Order status for shoppers.** On WooCommerce and Shopify stores, a shopper can check an order by giving its order number and the email used to place it.
+- **Works on any website and storefront.** Add it to WordPress/WooCommerce, Shopify, Wix, or any site with a single script tag. One deployment can answer for several sites.
 
 ## Repositories
 
