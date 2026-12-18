@@ -1,2 +1,2 @@
 # .github
-Organization profile for DooRMaN.ai (https://drmn.ai)
+Organization profile for Doorman AI (https://drmn.ai)
